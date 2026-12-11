@@ -1,21 +1,85 @@
-## 2000个摸鱼小游戏  
+<div align="center">
 
-需要源码可联系我：[海拥](https://blog.haiyong.site/about/)
-- 微信：[wh18363](https://haiyong.site/img/qrcode/weixin.png)
-- QQ: 1836360247
+# 🐟 海拥摸鱼游乐场（moyu）
 
-2000 个摸鱼游戏、工具源码集合及在线演示（更新中）：
-[https://game.haiyong.site/](https://game.haiyong.site/)
+**精选 25+ 本地开箱即玩的 HTML5 开源小游戏 / 前端工具 / 炫酷动画 + 2000+ 在线游戏合集**
 
+[![Stars](https://img.shields.io/github/stars/haiyong-dev/moyu?style=social)](https://github.com/haiyong-dev/moyu)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Online Demo](https://img.shields.io/badge/Online-game.haiyong.site-0ea5e9.svg)](https://game.haiyong.site/)
 
-## 海拥摸鱼小游戏
+</div>
 
-源码可联系站长获取
+---
 
-⭐️ 星标为热门小游戏
+## ✨ 仓库亮点
 
-## 游戏项目汇总 ✨
+- **全新现代化本地大厅（`index.html`）**：零外部依赖、支持实时搜索、分类筛选（摸鱼游戏 / 实用工具 / 炫酷动画）、深浅主题切换与「随机开玩」。
+- **25 款源码全部内置**：下载仓库后双击根目录 `index.html` 即可直接试玩与学习源码，无需安装任何依赖。
+- **2000+ 在线摸鱼游戏库**：完整在线合集持续更新于 👉 [https://game.haiyong.site/](https://game.haiyong.site/)
 
+---
+
+## 🔥 海拥更多开源项目推荐
+
+- **🎬 [海拥视频提取去水印（微信小程序 + Python 后端）](https://github.com/haiyong-dev/video-watermark-remover)**：支持抖音 / 快手 / 小红书 / 哔哩哔哩无水印视频、高清原图与文案一键提取，内置「清透海洋蓝」「蓝粉梦境」「曜石黑金」多套皮肤与直连 CDN 加速，MIT 开源！
+- **📝 个人博客**：[https://blog.haiyong.site/](https://blog.haiyong.site/)
+- **💬 联系作者**：[关于海拥](https://blog.haiyong.site/about/) · 微信：`wh18363` · QQ：`1836360247`
+
+---
+
+## 🎮 仓库内置开源项目一览（25 款）
+
+### 摸鱼游戏（15 款）
+| 项目 | 简介 | 入口文件 |
+| --- | --- | --- |
+| 🕹️ 小霸王游戏机 | 经典 FC 红白机网页模拟器 | `游戏-56.小霸王游戏机/index.html` |
+| ♟️ 中国象棋 | 内置 AI 对战的纯前端中国象棋 | `游戏-57.中国象棋/index.html` |
+| 🔢 响应式 2048 | 经典数字合成益智小游戏 | `游戏-2.响应式2048小游戏/index.html` |
+| 🦁 爱吹风的小狮子 | Three.js 3D 互动解压小游戏 | `游戏-1.爱吹风的小狮子/index.html` |
+| ✈️ 飞机躲避障碍 | 3D 飞行躲避障碍物 | `游戏-3.飞机躲避障碍/index.html` |
+| 🎅 圣诞老人过桥 | 长按搭桥精准落脚 | `游戏-4.圣诞老人过桥/index.html` |
+| 🧊 切方块 | Canvas 3D 极简切方块 | `游戏-5.切方块/index.html` |
+| 🔨 打地鼠 | 经典快节奏打地鼠 | `游戏-6.打地鼠/index.html` |
+| 🏃 JS 闯关小游戏 | 原生 JS 横版跳跃闯关 | `游戏-7.JS闯关小游戏/index.html` |
+| 🏗️ 盖塔楼 | 精准堆叠方块盖高楼 | `游戏-8.盖塔楼/index.html` |
+| 🐤 三只小鸡 | 趣味互动休闲小游戏 | `游戏-9.三只小鸡/index.html` |
+| 👑 杀死国王 | 经典策略反应小游戏 | `游戏-10.杀死国王/index.html` |
+| ✊ 石头剪刀布 | 简洁流畅的猜拳对战 | `游戏-26.石头剪刀布/index.html` |
+| 🃏 纸牌记忆游戏 | 翻牌配对考验瞬间记忆 | `游戏-51.纸牌记忆游戏/zhipaijiyi.html` |
+| 🎲 骰子游戏 | 网页掷骰子小游戏 | `游戏-52.骰子游戏/index.html` |
+
+### 实用工具（6 款）& 炫酷动画（4 款）
+| 分类 | 项目 | 入口文件 |
+| --- | --- | --- |
+| 🛠 工具 | 🪟 仿 Windows 桌面 | `工具-19.仿 Windows 桌面/index.html` |
+| 🛠 工具 | 📄 图片转 PDF 转换器 | `工具-20.图片-pdf转换器/pdf.html` |
+| 🛠 工具 | 🔍 图片放大镜 | `工具-21.图片放大镜/image-zoom.html` |
+| 🛠 工具 | 📝 实时字符计数器 | `工具-22.实时字符计数器/zifu.html` |
+| 🛠 工具 | 🎨 颜色生成器 | `工具-23.颜色生成器/color-generator.html` |
+| 🛠 工具 | 💾 将文本内容保存到文件 | `工具-24.将文本内容保存到文件/wenben.html` |
+| ✨ 动画 | ⌚ 黑色炫酷时钟 | `动画-7.黑色炫酷时钟/clock2.html` |
+| ✨ 动画 | 🌊 水波纹动画 | `动画-11.水波纹动画/wave.html` |
+| ✨ 动画 | 📊 响应式计数器 | `动画-12.响应式计数器/jishuqi.html` |
+| ✨ 动画 | 🕰️ 简单模拟时钟 | `动画-13.简单模拟时钟/clock4.html` |
+
+---
+
+## 🚀 本地运行方式
+
+```bash
+git clone https://github.com/haiyong-dev/moyu.git
+cd moyu
+# 直接双击 index.html，或使用任意静态服务器打开：
+npx serve .
+```
+
+---
+
+## 📚 完整 2000+ 在线游戏目录（点击展开）
+
+<details>
+<summary>点击展开完整在线游戏列表（持续更新于 game.haiyong.site）</summary>
 
 | 编号 | 游戏 | 说明 |
 | --- | --- | --- |
@@ -1593,3 +1657,4 @@
 11.水波纹动画：[https://haiyong.site/demo/wave.html](https://haiyong.site/demo/wave.html)\
 12.计数器动画：[https://haiyong.site/demo/jishuqi.html](https://haiyong.site/demo/jishuqi.html)\
 13.简单模拟时钟：[https://haiyong.site/demo/clock4.html](https://haiyong.site/demo/clock4.html)
+</details>
