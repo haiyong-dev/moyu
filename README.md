@@ -2,66 +2,93 @@
 
 # 🐟 海拥摸鱼游乐场（moyu）
 
-**精选 25+ 本地开箱即玩的 HTML5 开源小游戏 / 前端工具 / 炫酷动画 + 2000+ 在线游戏合集**
+**2026 全新升级：精选高颜值 3D / WebGL 网页游戏与源码 + 26 款本地开箱即玩合集 + 2000+ 在线游戏库**
 
 [![Stars](https://img.shields.io/github/stars/haiyong-dev/moyu?style=social)](https://github.com/haiyong-dev/moyu)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Online Demo](https://img.shields.io/badge/Online-game.haiyong.site-0ea5e9.svg)](https://game.haiyong.site/)
+[![3D Gallery](https://img.shields.io/badge/3D_Gallery-3d.haiyong.site-6366f1.svg)](https://3d.haiyong.site/christmas/)
 
 </div>
 
 ---
 
-## ✨ 仓库亮点
+## 🔥 2026 精选 3D / WebGL 作品
 
-- **全新现代化本地大厅（`index.html`）**：零外部依赖、支持实时搜索、分类筛选（摸鱼游戏 / 实用工具 / 炫酷动画）、深浅主题切换与「随机开玩」。
-- **25 款源码全部内置**：下载仓库后双击根目录 `index.html` 即可直接试玩与学习源码，无需安装任何依赖。
-- **2000+ 在线摸鱼游戏库**：完整在线合集持续更新于 👉 [https://game.haiyong.site/](https://game.haiyong.site/)
+| 预览 | 作品 | 技术亮点 | 在线体验 / 源码 |
+| :---: | --- | --- | --- |
+| <img src="assets/covers/sky-rush.jpg" width="180" /> | **🚀 急速苍穹 Sky Rush** | 美漫柴油朋克 3D 空战竞速，6 架战机 + 双画布渲染 + Web Audio 合成音效 | [在线直玩](https://game.haiyong.site/sky-rush/) · [本仓库源码](featured/sky-rush/index.html) |
+| <img src="assets/covers/tidewater.jpg" width="180" /> | **🎣 海岛钓鱼 Tidewater** | 写实 3D 热带海岛，频谱海浪 + 体积云光线步进 + 46 组音效（已汉化） | [在线直玩（汉化版）](https://game.haiyong.site/tidewater/) · [MIT 原仓库](https://github.com/dgreenheck/tidewater) |
+| <img src="assets/covers/grid-rush.jpg" width="180" /> | **🏎️ 方程式极速冲刺 Grid Rush** | 雨后湿地倒影 3D 网页方程式赛车，流畅漂移超车 | [在线直玩](https://game.haiyong.site/grid-rush/) · [开源源码](https://github.com/wy51ai/w-grid-rush) |
+| <img src="assets/covers/aurora-noel.jpg" width="180" /> | **🌌 极光圣诞树 Aurora Noël** | 雪山极光 + 音乐律动 + MediaPipe 摄像头隔空手势抓取照片 | [在线体验](https://3d.haiyong.site/christmas/aurora-noel/index.html) · [MIT 原仓库](https://github.com/wdaaaa/aurora-noel) |
+| <img src="assets/covers/particle-xmas-tree.jpg" width="180" /> | **⭐ 鎏金星河** | 85 万颗黑金水晶粒子实时渲染 + 星轨光环 + 银河漩涡 | [在线体验](https://3d.haiyong.site/christmas/particle-xmas-tree/index.html) · [原仓库](https://github.com/scsunchen/particle-xmas-tree) |
+| <img src="assets/covers/dear-you.jpg" width="180" /> | **💌 Dear You · 冬日来信** | 火漆信封拆信 + 3D 立体剪纸贺卡 + 8 Shader WebGL 粒子圣诞树 | [在线体验](https://3d.haiyong.site/christmas/dear-you/index.html) · [独立树](https://3d.haiyong.site/christmas/dear-you/tree.html) · [源码与许可](https://github.com/SteinaGate/dear-you#%E8%AE%B8%E5%8F%AF) |
+
+> 注：为尊重原作者许可协议并保持本仓库轻量可秒克隆，第三方重型 3D 项目或含非商用/混合许可的作品仅做精选索引展示，完整版权与许可归原作者所有；`featured/` 仅内置单文件/轻量可独立运行的源码。
+
+---
+
+## 📁 目录结构
+
+```text
+moyu/
+├── featured/           # 🔥 2026 精选单文件 / 轻量高质量源码（含 sky-rush）
+├── classic/            # 📦 经典 25 款怀旧小游戏 / 小工具 / 动画（games / tools / animations）
+├── assets/covers/      # 精选作品实景预览封面
+├── index.html          # 全新本地游乐场大厅（双击即可打开）
+└── README.md
+```
 
 ---
 
 ## 🔥 海拥更多开源项目推荐
 
-- **🎬 [海拥视频提取去水印（微信小程序 + Python 后端）](https://github.com/haiyong-dev/video-watermark-remover)**：支持抖音 / 快手 / 小红书 / 哔哩哔哩无水印视频、高清原图与文案一键提取，内置「清透海洋蓝」「蓝粉梦境」「曜石黑金」多套皮肤与直连 CDN 加速，MIT 开源！
-- **📝 个人博客**：[https://blog.haiyong.site/](https://blog.haiyong.site/)
+- **🧰 [海拥工具箱（微信小程序 · 57 款实用工具合集）](https://github.com/wanghao221/haiyong-dev-haiyong-toolbox)**：原生微信小程序 4 大分包架构，内置趣味摸鱼（11 款）、生活计算（21 款）、开发效率（14 款）与图片处理（11 款）共 57 款高频实用工具，MIT 开源！
+- **🎄 [海拥 3D 放映室 · 圣诞特辑](https://3d.haiyong.site/christmas/)**：精选高颜值可交互 WebGL 圣诞作品合集。
+- **🏠 海拥主页**：[https://haiyong.site/](https://haiyong.site/)
 - **💬 联系作者**：[关于海拥](https://blog.haiyong.site/about/) · 微信：`wh18363` · QQ：`1836360247`
 
 ---
 
-## 🎮 仓库内置开源项目一览（25 款）
+## 🎮 仓库内置源码一览（26 款，双击即玩）
 
-### 摸鱼游戏（15 款）
+### 2026 精选（1 款）
 | 项目 | 简介 | 入口文件 |
 | --- | --- | --- |
-| 🕹️ 小霸王游戏机 | 经典 FC 红白机网页模拟器 | `游戏-56.小霸王游戏机/index.html` |
-| ♟️ 中国象棋 | 内置 AI 对战的纯前端中国象棋 | `游戏-57.中国象棋/index.html` |
-| 🔢 响应式 2048 | 经典数字合成益智小游戏 | `游戏-2.响应式2048小游戏/index.html` |
-| 🦁 爱吹风的小狮子 | Three.js 3D 互动解压小游戏 | `游戏-1.爱吹风的小狮子/index.html` |
-| ✈️ 飞机躲避障碍 | 3D 飞行躲避障碍物 | `游戏-3.飞机躲避障碍/index.html` |
-| 🎅 圣诞老人过桥 | 长按搭桥精准落脚 | `游戏-4.圣诞老人过桥/index.html` |
-| 🧊 切方块 | Canvas 3D 极简切方块 | `游戏-5.切方块/index.html` |
-| 🔨 打地鼠 | 经典快节奏打地鼠 | `游戏-6.打地鼠/index.html` |
-| 🏃 JS 闯关小游戏 | 原生 JS 横版跳跃闯关 | `游戏-7.JS闯关小游戏/index.html` |
-| 🏗️ 盖塔楼 | 精准堆叠方块盖高楼 | `游戏-8.盖塔楼/index.html` |
-| 🐤 三只小鸡 | 趣味互动休闲小游戏 | `游戏-9.三只小鸡/index.html` |
-| 👑 杀死国王 | 经典策略反应小游戏 | `游戏-10.杀死国王/index.html` |
-| ✊ 石头剪刀布 | 简洁流畅的猜拳对战 | `游戏-26.石头剪刀布/index.html` |
-| 🃏 纸牌记忆游戏 | 翻牌配对考验瞬间记忆 | `游戏-51.纸牌记忆游戏/zhipaijiyi.html` |
-| 🎲 骰子游戏 | 网页掷骰子小游戏 | `游戏-52.骰子游戏/index.html` |
+| 🚀 急速苍穹 Sky Rush | 单文件 3D 美漫空战竞速（6 架战机 + 高空螺旋赛道） | `featured/sky-rush/index.html` |
 
-### 实用工具（6 款）& 炫酷动画（4 款）
+### 经典摸鱼游戏（15 款，位于 `classic/games/`）
+| 项目 | 简介 | 入口文件 |
+| --- | --- | --- |
+| 🕹️ 小霸王游戏机 | 经典 FC 红白机网页模拟器 | `classic/games/游戏-56.小霸王游戏机/index.html` |
+| ♟️ 中国象棋 | 内置 AI 对战的纯前端中国象棋 | `classic/games/游戏-57.中国象棋/index.html` |
+| 🔢 响应式 2048 | 经典数字合成益智小游戏 | `classic/games/游戏-2.响应式2048小游戏/index.html` |
+| 🦁 爱吹风的小狮子 | Three.js 3D 互动解压小游戏 | `classic/games/游戏-1.爱吹风的小狮子/index.html` |
+| ✈️ 飞机躲避障碍 | 3D 飞行躲避障碍物 | `classic/games/游戏-3.飞机躲避障碍/index.html` |
+| 🎅 圣诞老人过桥 | 长按搭桥精准落脚 | `classic/games/游戏-4.圣诞老人过桥/index.html` |
+| 🧊 切方块 | Canvas 3D 极简切方块 | `classic/games/游戏-5.切方块/index.html` |
+| 🔨 打地鼠 | 经典快节奏打地鼠 | `classic/games/游戏-6.打地鼠/index.html` |
+| 🏃 JS 闯关小游戏 | 原生 JS 横版跳跃闯关 | `classic/games/游戏-7.JS闯关小游戏/index.html` |
+| 🏗️ 盖塔楼 | 精准堆叠方块盖高楼 | `classic/games/游戏-8.盖塔楼/index.html` |
+| 🐤 三只小鸡 | 趣味互动休闲小游戏 | `classic/games/游戏-9.三只小鸡/index.html` |
+| 👑 杀死国王 | 经典策略反应小游戏 | `classic/games/游戏-10.杀死国王/index.html` |
+| ✊ 石头剪刀布 | 简洁流畅的猜拳对战 | `classic/games/游戏-26.石头剪刀布/index.html` |
+| 🃏 纸牌记忆游戏 | 翻牌配对考验瞬间记忆 | `classic/games/游戏-51.纸牌记忆游戏/zhipaijiyi.html` |
+| 🎲 骰子游戏 | 网页掷骰子小游戏 | `classic/games/游戏-52.骰子游戏/index.html` |
+
+### 经典实用工具（6 款）& 炫酷动画（4 款）
 | 分类 | 项目 | 入口文件 |
 | --- | --- | --- |
-| 🛠 工具 | 🪟 仿 Windows 桌面 | `工具-19.仿 Windows 桌面/index.html` |
-| 🛠 工具 | 📄 图片转 PDF 转换器 | `工具-20.图片-pdf转换器/pdf.html` |
-| 🛠 工具 | 🔍 图片放大镜 | `工具-21.图片放大镜/image-zoom.html` |
-| 🛠 工具 | 📝 实时字符计数器 | `工具-22.实时字符计数器/zifu.html` |
-| 🛠 工具 | 🎨 颜色生成器 | `工具-23.颜色生成器/color-generator.html` |
-| 🛠 工具 | 💾 将文本内容保存到文件 | `工具-24.将文本内容保存到文件/wenben.html` |
-| ✨ 动画 | ⌚ 黑色炫酷时钟 | `动画-7.黑色炫酷时钟/clock2.html` |
-| ✨ 动画 | 🌊 水波纹动画 | `动画-11.水波纹动画/wave.html` |
-| ✨ 动画 | 📊 响应式计数器 | `动画-12.响应式计数器/jishuqi.html` |
-| ✨ 动画 | 🕰️ 简单模拟时钟 | `动画-13.简单模拟时钟/clock4.html` |
+| 🛠 工具 | 🪟 仿 Windows 桌面 | `classic/tools/工具-19.仿 Windows 桌面/index.html` |
+| 🛠 工具 | 📄 图片转 PDF 转换器 | `classic/tools/工具-20.图片-pdf转换器/pdf.html` |
+| 🛠 工具 | 🔍 图片放大镜 | `classic/tools/工具-21.图片放大镜/image-zoom.html` |
+| 🛠 工具 | 📝 实时字符计数器 | `classic/tools/工具-22.实时字符计数器/zifu.html` |
+| 🛠 工具 | 🎨 颜色生成器 | `classic/tools/工具-23.颜色生成器/color-generator.html` |
+| 🛠 工具 | 💾 将文本内容保存到文件 | `classic/tools/工具-24.将文本内容保存到文件/wenben.html` |
+| ✨ 动画 | ⌚ 黑色炫酷时钟 | `classic/animations/动画-7.黑色炫酷时钟/clock2.html` |
+| ✨ 动画 | 🌊 水波纹动画 | `classic/animations/动画-11.水波纹动画/wave.html` |
+| ✨ 动画 | 📊 响应式计数器 | `classic/animations/动画-12.响应式计数器/jishuqi.html` |
+| ✨ 动画 | 🕰️ 简单模拟时钟 | `classic/animations/动画-13.简单模拟时钟/clock4.html` |
 
 ---
 

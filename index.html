@@ -46,15 +46,21 @@
     }
 
     .hero {
-      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #0ea5e9 100%);
-      color: #ffffff;
-      padding: 44px 20px 64px;
+      background:
+        radial-gradient(60% 120% at 85% 0%, rgba(37, 99, 235, 0.10), transparent 65%),
+        radial-gradient(50% 100% at 10% 0%, rgba(14, 165, 233, 0.08), transparent 60%),
+        linear-gradient(180deg, #ffffff 0%, #f4f7fb 100%);
+      color: var(--text);
+      padding: 32px 20px 36px;
+      border-bottom: 1px solid var(--border);
       position: relative;
       overflow: hidden;
     }
 
     [data-theme="dark"] .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #172554 100%);
+      background:
+        radial-gradient(60% 120% at 85% 0%, rgba(56, 189, 248, 0.12), transparent 65%),
+        linear-gradient(180deg, #111622 0%, #0b0d12 100%);
     }
 
     .hero-inner, .main {
@@ -68,7 +74,7 @@
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .brand {
@@ -77,14 +83,16 @@
       gap: 10px;
       font-weight: 700;
       font-size: 18px;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.2px;
+      color: var(--text);
     }
 
     .brand-badge {
       font-size: 12px;
       padding: 3px 10px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.18);
+      background: var(--pill-bg);
+      color: var(--pill-text);
       font-weight: 600;
     }
 
@@ -96,39 +104,42 @@
     }
 
     .top-btn {
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      background: rgba(255, 255, 255, 0.14);
-      color: #ffffff;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
       padding: 7px 14px;
       border-radius: 999px;
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
       text-decoration: none;
-      transition: background 0.15s ease, transform 0.15s ease;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
     }
 
     .top-btn:hover {
-      background: rgba(255, 255, 255, 0.24);
+      border-color: var(--accent);
+      color: var(--accent);
       transform: translateY(-1px);
     }
 
     .hero h1 {
-      font-size: clamp(26px, 4vw, 38px);
+      font-size: clamp(26px, 3.8vw, 36px);
       font-weight: 800;
-      letter-spacing: -0.5px;
+      letter-spacing: -0.4px;
       margin-bottom: 10px;
+      color: var(--text);
     }
 
     .hero p {
       font-size: 15px;
-      color: rgba(255, 255, 255, 0.88);
-      max-width: 680px;
+      color: var(--muted);
+      max-width: 720px;
     }
 
     .main {
-      padding: 0 20px 64px;
-      margin-top: -34px;
+      padding: 28px 20px 64px;
+      margin-top: 0;
       position: relative;
       z-index: 2;
     }
@@ -333,6 +344,119 @@
       color: var(--pill-text);
     }
 
+    .featured-section {
+      margin: 0 0 36px;
+      position: relative;
+      z-index: 2;
+    }
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .sec-head h2 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .sec-head span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 960px) { .featured-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 620px) { .featured-grid { grid-template-columns: 1fr; } }
+    .fcard {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .fcard:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.14);
+    }
+    .fcover {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #0f172a;
+    }
+    .fcover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .fcard:hover .fcover img { transform: scale(1.04); }
+    .fbadge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #ffffff;
+      backdrop-filter: blur(6px);
+    }
+    .fbadge.local { background: linear-gradient(135deg, #2563eb, #0ea5e9); }
+    .fbody {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .fbody h3 { font-size: 16px; font-weight: 700; }
+    .fbody p { font-size: 13px; color: var(--muted); line-height: 1.55; flex: 1; }
+    .ftags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .ftags span {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      font-weight: 500;
+    }
+    .factions {
+      display: flex;
+      gap: 8px;
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+    .fbtn {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      padding: 7px 10px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #ffffff;
+    }
+    .fbtn.ghost {
+      flex: 0 0 auto;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -360,16 +484,125 @@
           <a class="top-btn" href="https://github.com/haiyong-dev/moyu" target="_blank" rel="noopener">⭐ GitHub</a>
         </div>
       </div>
-      <h1>纯前端 HTML5 摸鱼小游戏 &amp; 创意工具合集</h1>
-      <p>内置 25 款免后端、开箱即玩的开源小游戏、实用小工具与炫酷 CSS/JS 动画，支持直接双击本地运行或部署至 GitHub Pages。</p>
+      <h1>纯前端 HTML5 摸鱼小游戏 &amp; 3D 创意合集</h1>
+      <p>全新升级！置顶收录 2026 高颜值 3D / WebGL 精选作品（含本地内置单文件源码），同时保留 25 款经典开箱即玩小游戏、小工具与动画。</p>
     </div>
   </header>
 
   <main class="main">
+    <section class="featured-section">
+      <div class="sec-head">
+        <h2>🔥 2026 精选 3D / WebGL 作品</h2>
+        <span>高颜值可交互 · 支持本地直开或跳转开源原站</span>
+      </div>
+      <div class="featured-grid">
+        <article class="fcard">
+          <div class="fcover">
+            <img src="assets/covers/sky-rush.jpg" alt="急速苍穹 Sky Rush" loading="lazy" />
+            <span class="fbadge local">本仓库内置源码</span>
+          </div>
+          <div class="fbody">
+            <h3>🚀 急速苍穹 Sky Rush</h3>
+            <p>美漫柴油朋克 3D 反重力空战竞速！6 架武装战机、5.4 公里螺旋赛道、双画布渲染与 Web Audio 合成音效，单文件双击即玩。</p>
+            <div class="ftags"><span>Three.js</span><span>单文件源码</span><span>空战竞速</span></div>
+            <div class="factions">
+              <a class="fbtn" href="featured/sky-rush/index.html" target="_blank" rel="noopener">▷ 本地开玩</a>
+              <a class="fbtn ghost" href="https://game.haiyong.site/sky-rush/" target="_blank" rel="noopener">在线版</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcover">
+            <img src="assets/covers/tidewater.jpg" alt="海岛钓鱼 Tidewater" loading="lazy" />
+            <span class="fbadge">MIT 开源 · 中文汉化</span>
+          </div>
+          <div class="fbody">
+            <h3>🎣 海岛钓鱼 Tidewater</h3>
+            <p>纯浏览器 3D 写实热带海岛！频谱海浪 + 体积云光线步进 + 46 组水下/陆地音效，支持甩竿遛鱼、跳海潜水与开船出海。</p>
+            <div class="ftags"><span>WebGL</span><span>已汉化</span><span>MIT</span></div>
+            <div class="factions">
+              <a class="fbtn" href="https://game.haiyong.site/tidewater/" target="_blank" rel="noopener">▷ 在线直玩</a>
+              <a class="fbtn ghost" href="https://github.com/dgreenheck/tidewater" target="_blank" rel="noopener">开源源码</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcover">
+            <img src="assets/covers/grid-rush.jpg" alt="方程式极速冲刺 Grid Rush" loading="lazy" />
+            <span class="fbadge">3D 赛车 · 开源收录</span>
+          </div>
+          <div class="fbody">
+            <h3>🏎️ 方程式极速冲刺 Grid Rush</h3>
+            <p>雨后湿地倒影清晰可见的 3D 网页方程式赛车，流畅漂移超车，免下载打开浏览器即刻上赛道。</p>
+            <div class="ftags"><span>3D 赛车</span><span>WebGL</span><span>免下载</span></div>
+            <div class="factions">
+              <a class="fbtn" href="https://game.haiyong.site/grid-rush/" target="_blank" rel="noopener">▷ 在线直玩</a>
+              <a class="fbtn ghost" href="https://github.com/wy51ai/w-grid-rush" target="_blank" rel="noopener">开源源码</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcover">
+            <img src="assets/covers/aurora-noel.jpg" alt="极光圣诞树 Aurora Noël" loading="lazy" />
+            <span class="fbadge">MIT 开源 · 手势交互</span>
+          </div>
+          <div class="fbody">
+            <h3>🌌 极光圣诞树 Aurora Noël</h3>
+            <p>雪山、北极光、漂浮照片墙与音乐律动，支持浏览器本地 MediaPipe 摄像头隔空手势抓取照片。</p>
+            <div class="ftags"><span>Three.js</span><span>MediaPipe</span><span>MIT</span></div>
+            <div class="factions">
+              <a class="fbtn" href="https://3d.haiyong.site/christmas/aurora-noel/index.html" target="_blank" rel="noopener">▷ 在线体验</a>
+              <a class="fbtn ghost" href="https://github.com/wdaaaa/aurora-noel" target="_blank" rel="noopener">开源源码</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcover">
+            <img src="assets/covers/particle-xmas-tree.jpg" alt="鎏金星河" loading="lazy" />
+            <span class="fbadge">85万粒子 · 圣诞特辑</span>
+          </div>
+          <div class="fbody">
+            <h3>⭐ 鎏金星河</h3>
+            <p>85 万颗黑金水晶粒子实时渲染、星轨光环与底部银河漩涡，震撼级 GPU 点云粒子视觉盛宴。</p>
+            <div class="ftags"><span>85万粒子</span><span>Shader</span><span>WebGL</span></div>
+            <div class="factions">
+              <a class="fbtn" href="https://3d.haiyong.site/christmas/particle-xmas-tree/index.html" target="_blank" rel="noopener">▷ 在线体验</a>
+              <a class="fbtn ghost" href="https://github.com/scsunchen/particle-xmas-tree" target="_blank" rel="noopener">原仓库</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcover">
+            <img src="assets/covers/dear-you.jpg" alt="Dear You 冬日来信" loading="lazy" />
+            <span class="fbadge">贺卡 &amp; 粒子树</span>
+          </div>
+          <div class="fbody">
+            <h3>💌 Dear You · 冬日来信</h3>
+            <p>火漆信封拆信仪式 + 3D 立体剪纸贺卡 + 8 Shader WebGL 粒子圣诞树，支持自定义祝福与独立粒子树模式。</p>
+            <div class="ftags"><span>3D 贺卡</span><span>粒子树</span><span>极速优化版</span></div>
+            <div class="factions">
+              <a class="fbtn" href="https://3d.haiyong.site/christmas/dear-you/index.html" target="_blank" rel="noopener">▷ 在线体验</a>
+              <a class="fbtn ghost" href="https://github.com/SteinaGate/dear-you#%E8%AE%B8%E5%8F%AF" target="_blank" rel="noopener">源码与许可</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="sec-head" style="margin-bottom:10px;">
+      <h2>📦 经典本地内置合集（26 款开箱即玩）</h2>
+      <span>全部源码位于 featured/ 与 classic/ 目录，无需后端</span>
+    </div>
+
     <section class="toolbar">
       <div class="tabs" id="tabs">
-        <button class="tab active" data-cat="all">全部 (25)</button>
-        <button class="tab" data-cat="game">🎮 摸鱼游戏 (15)</button>
+        <button class="tab active" data-cat="all">全部 (26)</button>
+        <button class="tab" data-cat="game">🎮 摸鱼游戏 (16)</button>
         <button class="tab" data-cat="tool">🛠 实用工具 (6)</button>
         <button class="tab" data-cat="anim">✨ 炫酷动画 (4)</button>
       </div>
@@ -383,12 +616,12 @@
 
     <section class="promo">
       <div>
-        <h3>🔥 更多开源项目：海拥视频提取去水印（微信小程序 + Python 后端）</h3>
-        <p>支持抖音 / 快手 / 小红书 / B站无水印视频与高清原图提取，海洋蓝 &amp; 曜石黑金双皮肤，MIT 开源。</p>
+        <h3>🔥 更多开源项目：海拥工具箱（57 款实用工具微信小程序）</h3>
+        <p>原生微信小程序 4 大分包架构，内置趣味摸鱼、生活计算、开发效率与图片处理共 57 款常用工具，MIT 开源。</p>
       </div>
       <div class="promo-links">
-        <a class="promo-btn" href="https://github.com/haiyong-dev/video-watermark-remover" target="_blank" rel="noopener">查看开源项目</a>
-        <a class="promo-btn soft" href="https://blog.haiyong.site/" target="_blank" rel="noopener">海拥博客</a>
+        <a class="promo-btn" href="https://github.com/wanghao221/haiyong-dev-haiyong-toolbox" target="_blank" rel="noopener">查看开源项目</a>
+        <a class="promo-btn soft" href="https://haiyong.site/" target="_blank" rel="noopener">海拥主页</a>
       </div>
     </section>
 
@@ -399,33 +632,34 @@
 
   <script>
     const ITEMS = [
-      { title: "小霸王游戏机", cat: "game", icon: "🕹️", desc: "经典 FC 红白机网页模拟器，重温童年魂斗罗、超级马里奥。", path: "游戏-56.小霸王游戏机/index.html" },
-      { title: "中国象棋", cat: "game", icon: "♟️", desc: "带内置 AI 对战的纯前端中国象棋，支持棋谱与不同难度。", path: "游戏-57.中国象棋/index.html" },
-      { title: "响应式 2048", cat: "game", icon: "🔢", desc: "经典数字合成益智小游戏，适配桌面与移动端触屏。", path: "游戏-2.响应式2048小游戏/index.html" },
-      { title: "爱吹风的小狮子", cat: "game", icon: "🦁", desc: "Three.js 3D 互动解压动画小游戏，拖动风扇帮小狮子乘凉。", path: "游戏-1.爱吹风的小狮子/index.html" },
-      { title: "飞机躲避障碍", cat: "game", icon: "✈️", desc: "3D 飞行躲避障碍物，考验手速与节奏感的解压游戏。", path: "游戏-3.飞机躲避障碍/index.html" },
-      { title: "圣诞老人过桥", cat: "game", icon: "🎅", desc: "长按搭桥精准落脚，类似经典「英雄难过棍子关」。", path: "游戏-4.圣诞老人过桥/index.html" },
-      { title: "切方块", cat: "game", icon: "🧊", desc: "Canvas 3D 极简切方块，清脆爽快的解压小游戏。", path: "游戏-5.切方块/index.html" },
-      { title: "打地鼠", cat: "game", icon: "🔨", desc: "经典快节奏打地鼠小游戏，看看一分钟能拿多少分。", path: "游戏-6.打地鼠/index.html" },
-      { title: "JS 闯关小游戏", cat: "game", icon: "🏃", desc: "纯原生 JavaScript 实现的横版跳跃闯关游戏。", path: "游戏-7.JS闯关小游戏/index.html" },
-      { title: "盖塔楼", cat: "game", icon: "🏗️", desc: "精准堆叠方块盖高楼，节奏越快越上头。", path: "游戏-8.盖塔楼/index.html" },
-      { title: "三只小鸡", cat: "game", icon: "🐤", desc: "轻松可爱的趣味互动小游戏，摸鱼放松必备。", path: "游戏-9.三只小鸡/index.html" },
-      { title: "杀死国王", cat: "game", icon: "👑", desc: "经典策略反应小游戏，趁国王不注意完成刺杀。", path: "游戏-10.杀死国王/index.html" },
-      { title: "石头剪刀布", cat: "game", icon: "✊", desc: "简洁流畅的猜拳对战小游戏，适合前端入门学习。", path: "游戏-26.石头剪刀布/index.html" },
-      { title: "纸牌记忆游戏", cat: "game", icon: "🃏", desc: "翻牌配对考验瞬间记忆力，记录步数与通关时间。", path: "游戏-51.纸牌记忆游戏/zhipaijiyi.html" },
-      { title: "骰子游戏", cat: "game", icon: "🎲", desc: "清爽的网页掷骰子小游戏，聚会与摸鱼小道具。", path: "游戏-52.骰子游戏/index.html" },
+      { title: "急速苍穹 Sky Rush", cat: "game", icon: "🚀", desc: "2026 精选！单文件 3D 美漫柴油朋克空战竞速，6 架武装战机 + 螺旋高空赛道。", path: "featured/sky-rush/index.html" },
+      { title: "小霸王游戏机", cat: "game", icon: "🕹️", desc: "经典 FC 红白机网页模拟器，重温童年魂斗罗、超级马里奥。", path: "classic/games/游戏-56.小霸王游戏机/index.html" },
+      { title: "中国象棋", cat: "game", icon: "♟️", desc: "带内置 AI 对战的纯前端中国象棋，支持棋谱与不同难度。", path: "classic/games/游戏-57.中国象棋/index.html" },
+      { title: "响应式 2048", cat: "game", icon: "🔢", desc: "经典数字合成益智小游戏，适配桌面与移动端触屏。", path: "classic/games/游戏-2.响应式2048小游戏/index.html" },
+      { title: "爱吹风的小狮子", cat: "game", icon: "🦁", desc: "Three.js 3D 互动解压动画小游戏，拖动风扇帮小狮子乘凉。", path: "classic/games/游戏-1.爱吹风的小狮子/index.html" },
+      { title: "飞机躲避障碍", cat: "game", icon: "✈️", desc: "3D 飞行躲避障碍物，考验手速与节奏感的解压游戏。", path: "classic/games/游戏-3.飞机躲避障碍/index.html" },
+      { title: "圣诞老人过桥", cat: "game", icon: "🎅", desc: "长按搭桥精准落脚，类似经典「英雄难过棍子关」。", path: "classic/games/游戏-4.圣诞老人过桥/index.html" },
+      { title: "切方块", cat: "game", icon: "🧊", desc: "Canvas 3D 极简切方块，清脆爽快的解压小游戏。", path: "classic/games/游戏-5.切方块/index.html" },
+      { title: "打地鼠", cat: "game", icon: "🔨", desc: "经典快节奏打地鼠小游戏，看看一分钟能拿多少分。", path: "classic/games/游戏-6.打地鼠/index.html" },
+      { title: "JS 闯关小游戏", cat: "game", icon: "🏃", desc: "纯原生 JavaScript 实现的横版跳跃闯关游戏。", path: "classic/games/游戏-7.JS闯关小游戏/index.html" },
+      { title: "盖塔楼", cat: "game", icon: "🏗️", desc: "精准堆叠方块盖高楼，节奏越快越上头。", path: "classic/games/游戏-8.盖塔楼/index.html" },
+      { title: "三只小鸡", cat: "game", icon: "🐤", desc: "轻松可爱的趣味互动小游戏，摸鱼放松必备。", path: "classic/games/游戏-9.三只小鸡/index.html" },
+      { title: "杀死国王", cat: "game", icon: "👑", desc: "经典策略反应小游戏，趁国王不注意完成刺杀。", path: "classic/games/游戏-10.杀死国王/index.html" },
+      { title: "石头剪刀布", cat: "game", icon: "✊", desc: "简洁流畅的猜拳对战小游戏，适合前端入门学习。", path: "classic/games/游戏-26.石头剪刀布/index.html" },
+      { title: "纸牌记忆游戏", cat: "game", icon: "🃏", desc: "翻牌配对考验瞬间记忆力，记录步数与通关时间。", path: "classic/games/游戏-51.纸牌记忆游戏/zhipaijiyi.html" },
+      { title: "骰子游戏", cat: "game", icon: "🎲", desc: "清爽的网页掷骰子小游戏，聚会与摸鱼小道具。", path: "classic/games/游戏-52.骰子游戏/index.html" },
 
-      { title: "仿 Windows 桌面", cat: "tool", icon: "🪟", desc: "纯前端还原 Windows 桌面交互界面与窗口体验。", path: "工具-19.仿 Windows 桌面/index.html" },
-      { title: "图片转 PDF 转换器", cat: "tool", icon: "📄", desc: "浏览器本地将多张图片一键合成 PDF 文档。", path: "工具-20.图片-pdf转换器/pdf.html" },
-      { title: "图片放大镜", cat: "tool", icon: "🔍", desc: "电商级商品图局部高清放大镜交互组件示例。", path: "工具-21.图片放大镜/image-zoom.html" },
-      { title: "实时字符计数器", cat: "tool", icon: "📝", desc: "输入文字实时统计字数、字符数与段落信息。", path: "工具-22.实时字符计数器/zifu.html" },
-      { title: "颜色生成器", cat: "tool", icon: "🎨", desc: "随机生成配色灵感与十六进制色值，一键复制。", path: "工具-23.颜色生成器/color-generator.html" },
-      { title: "文本保存到文件", cat: "tool", icon: "💾", desc: "将网页输入的文本直接导出为本地文件保存。", path: "工具-24.将文本内容保存到文件/wenben.html" },
+      { title: "仿 Windows 桌面", cat: "tool", icon: "🪟", desc: "纯前端还原 Windows 桌面交互界面与窗口体验。", path: "classic/tools/工具-19.仿 Windows 桌面/index.html" },
+      { title: "图片转 PDF 转换器", cat: "tool", icon: "📄", desc: "浏览器本地将多张图片一键合成 PDF 文档。", path: "classic/tools/工具-20.图片-pdf转换器/pdf.html" },
+      { title: "图片放大镜", cat: "tool", icon: "🔍", desc: "电商级商品图局部高清放大镜交互组件示例。", path: "classic/tools/工具-21.图片放大镜/image-zoom.html" },
+      { title: "实时字符计数器", cat: "tool", icon: "📝", desc: "输入文字实时统计字数、字符数与段落信息。", path: "classic/tools/工具-22.实时字符计数器/zifu.html" },
+      { title: "颜色生成器", cat: "tool", icon: "🎨", desc: "随机生成配色灵感与十六进制色值，一键复制。", path: "classic/tools/工具-23.颜色生成器/color-generator.html" },
+      { title: "文本保存到文件", cat: "tool", icon: "💾", desc: "将网页输入的文本直接导出为本地文件保存。", path: "classic/tools/工具-24.将文本内容保存到文件/wenben.html" },
 
-      { title: "黑色炫酷时钟", cat: "anim", icon: "⌚", desc: "暗黑霓虹风格的动态机械表盘时钟动画。", path: "动画-7.黑色炫酷时钟/clock2.html" },
-      { title: "水波纹动画", cat: "anim", icon: "🌊", desc: "CSS/JS 实现的柔和水波扩散视觉特效。", path: "动画-11.水波纹动画/wave.html" },
-      { title: "响应式计数器", cat: "anim", icon: "📊", desc: "带平滑递增动效的数据看板数字计数器。", path: "动画-12.响应式计数器/jishuqi.html" },
-      { title: "简单模拟时钟", cat: "anim", icon: "🕰️", desc: "极简石英表盘模拟时钟，代码简洁易读。", path: "动画-13.简单模拟时钟/clock4.html" }
+      { title: "黑色炫酷时钟", cat: "anim", icon: "⌚", desc: "暗黑霓虹风格的动态机械表盘时钟动画。", path: "classic/animations/动画-7.黑色炫酷时钟/clock2.html" },
+      { title: "水波纹动画", cat: "anim", icon: "🌊", desc: "CSS/JS 实现的柔和水波扩散视觉特效。", path: "classic/animations/动画-11.水波纹动画/wave.html" },
+      { title: "响应式计数器", cat: "anim", icon: "📊", desc: "带平滑递增动效的数据看板数字计数器。", path: "classic/animations/动画-12.响应式计数器/jishuqi.html" },
+      { title: "简单模拟时钟", cat: "anim", icon: "🕰️", desc: "极简石英表盘模拟时钟，代码简洁易读。", path: "classic/animations/动画-13.简单模拟时钟/clock4.html" }
     ];
 
     const CAT_NAMES = { game: "摸鱼游戏", tool: "实用工具", anim: "炫酷动画" };
