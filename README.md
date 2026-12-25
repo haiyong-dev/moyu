@@ -2,7 +2,7 @@
 
 # 🐟 海拥摸鱼游乐场（moyu）
 
-**2026 全新升级：精选高颜值 3D / WebGL 网页游戏与源码 + 26 款本地开箱即玩合集 + 2000+ 在线游戏库**
+**2026 全新升级：18 款精选高颜值 3D / WebGL 网页作品 + 30 款本地开箱即玩源码 + 2000+ 在线游戏库**
 
 [![Stars](https://img.shields.io/github/stars/haiyong-dev/moyu?style=social)](https://github.com/haiyong-dev/moyu)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -13,13 +13,37 @@
 
 ---
 
-## 🔥 2026 精选 3D / WebGL 作品
+## 🔥 2026 精选 3D / WebGL 作品（18 款）
+
+### 🕹️ 本仓库内置单文件 3D 源码（5 款，下载双击即玩）
 
 | 预览 | 作品 | 技术亮点 | 在线体验 / 源码 |
 | :---: | --- | --- | --- |
 | <img src="assets/covers/sky-rush.jpg" width="180" /> | **🚀 急速苍穹 Sky Rush** | 美漫柴油朋克 3D 空战竞速，6 架战机 + 双画布渲染 + Web Audio 合成音效 | [在线直玩](https://game.haiyong.site/sky-rush/) · [本仓库源码](featured/sky-rush/index.html) |
+| <img src="assets/covers/frostline-wildrun.jpg" width="180" /> | **⛷️ 雪线狂飙滑雪 Frostline Wildrun** | 3D 雪山极速滑降，单文件纯前端 WebGL 流畅体验 | [在线直玩](https://game.haiyong.site/frostline-wildrun/) · [本仓库源码](featured/frostline-wildrun/index.html) |
+| <img src="assets/covers/golden-line.jpg" width="180" /> | **🚂 黄金时刻蒸汽列车 The Golden Line** | 温暖日落光影 3D 蒸汽列车驾驶与风景巡游，单文件免依赖 | [在线直玩](https://game.haiyong.site/golden-line/) · [本仓库源码](featured/golden-line/index.html) |
+| <img src="assets/covers/fjord-flight.jpg" width="180" /> | **🛩️ 峡湾水上飞机 Fjord Flight** | 3D 北欧峡湾水上飞机起降与自由飞行模拟，单文件直开 | [在线直玩](https://game.haiyong.site/fjord-flight/) · [本仓库源码](featured/fjord-flight/index.html) |
+| <img src="assets/covers/storm-passage.jpg" width="180" /> | **⛵ 风暴航路 Storm Passage** | 狂风巨浪 3D 航海生存冒险，沉浸式海洋波浪与风暴氛围 | [在线直玩](https://game.haiyong.site/storm-passage/) · [本仓库源码](featured/storm-passage/index.html) |
+
+### ⭐ 精选 MIT / 开源 3D 与独立网页游戏（10 款）
+
+| 预览 | 作品 | 技术亮点 | 在线体验 / 原仓库 |
+| :---: | --- | --- | --- |
 | <img src="assets/covers/tidewater.jpg" width="180" /> | **🎣 海岛钓鱼 Tidewater** | 写实 3D 热带海岛，频谱海浪 + 体积云光线步进 + 46 组音效（已汉化） | [在线直玩（汉化版）](https://game.haiyong.site/tidewater/) · [MIT 原仓库](https://github.com/dgreenheck/tidewater) |
 | <img src="assets/covers/grid-rush.jpg" width="180" /> | **🏎️ 方程式极速冲刺 Grid Rush** | 雨后湿地倒影 3D 网页方程式赛车，流畅漂移超车 | [在线直玩](https://game.haiyong.site/grid-rush/) · [开源源码](https://github.com/wy51ai/w-grid-rush) |
+| <img src="assets/covers/summer-cycle.jpg" width="180" /> | **🚲 夏日吉卜力单车 Summer Cycle** | 治愈系吉卜力动画画风 3D 单车骑行，夏日微风与光影质感 | [在线直玩](https://game.haiyong.site/summer-cycle/) · [MIT 原仓库](https://github.com/StarKnightt/summer-cycle) |
+| <img src="assets/covers/mykonos-voxels.jpg" width="180" /> | **🏝️ 米科诺斯海岛建造 Mykonos Voxels** | 爱琴海蓝白体素风 3D 海岛自由建造沙盒 | [在线直玩](https://game.haiyong.site/mykonos-voxels/) · [MIT 原仓库](https://github.com/boona13/mykonos-island-voxels) |
+| <img src="assets/covers/turbo-kart-rally.jpg" width="180" /> | **🏁 涡轮卡丁车拉力赛 Turbo Kart Rally** | 快节奏 3D 网页卡丁车漂移竞速拉力赛 | [在线直玩](https://game.haiyong.site/turbo-kart-rally/) · [MIT 原仓库](https://github.com/bridge-mind/turbo-kart-rally) |
+| <img src="assets/covers/little-city.jpg" width="180" /> | **🏘️ 手绘城市建造 Little City** | 清新手绘风网页模拟城市建造与规划 | [在线直玩](https://game.haiyong.site/little-city/) · [MIT 原仓库](https://github.com/yaoderek/littlecity.io) |
+| <img src="assets/covers/moon-rover.jpg" width="180" /> | **🌕 月球探测车 REGOLITH** | 3D 月球表面探测车驾驶与寂静月海探索 | [在线直玩](https://game.haiyong.site/moon-rover/) · [MIT 原仓库](https://github.com/winchxyz/moon-rover) |
+| <img src="assets/covers/last-lantern.jpg" width="180" /> | **🏮 最后的提灯 The Last Lantern** | 暗黑光影氛围感独立冒险小游戏 | [在线直玩](https://game.haiyong.site/last-lantern/) · [MIT 原仓库](https://github.com/kevintngo/last-lantern) |
+| <img src="assets/covers/hollowcore.jpg" width="180" /> | **⚔️ 空核弹幕地牢 Hollowcore** | 爽快高密度弹幕射击 Roguelike 地牢闯关 | [在线直玩](https://game.haiyong.site/hollowcore/) · [MIT 原仓库](https://github.com/kevintngo/hollowcore) |
+| <img src="assets/covers/duck-hunt.jpg" width="180" /> | **🦆 经典打鸭子猎手 Duck Hunt JS** | 高度还原 FC 经典打鸭子网页重制版 | [在线直玩](https://game.haiyong.site/duck-hunt/) · [MIT 原仓库](https://github.com/MattSurabian/DuckHunt-JS) |
+
+### 🎄 3D 圣诞冬日特辑（3 款）
+
+| 预览 | 作品 | 技术亮点 | 在线体验 / 原仓库 |
+| :---: | --- | --- | --- |
 | <img src="assets/covers/aurora-noel.jpg" width="180" /> | **🌌 极光圣诞树 Aurora Noël** | 雪山极光 + 音乐律动 + MediaPipe 摄像头隔空手势抓取照片 | [在线体验](https://3d.haiyong.site/christmas/aurora-noel/index.html) · [MIT 原仓库](https://github.com/wdaaaa/aurora-noel) |
 | <img src="assets/covers/particle-xmas-tree.jpg" width="180" /> | **⭐ 鎏金星河** | 85 万颗黑金水晶粒子实时渲染 + 星轨光环 + 银河漩涡 | [在线体验](https://3d.haiyong.site/christmas/particle-xmas-tree/index.html) · [原仓库](https://github.com/scsunchen/particle-xmas-tree) |
 | <img src="assets/covers/dear-you.jpg" width="180" /> | **💌 Dear You · 冬日来信** | 火漆信封拆信 + 3D 立体剪纸贺卡 + 8 Shader WebGL 粒子圣诞树 | [在线体验](https://3d.haiyong.site/christmas/dear-you/index.html) · [独立树](https://3d.haiyong.site/christmas/dear-you/tree.html) · [源码与许可](https://github.com/SteinaGate/dear-you#%E8%AE%B8%E5%8F%AF) |
@@ -54,12 +78,16 @@ moyu/
 
 ---
 
-## 🎮 仓库内置源码一览（26 款，双击即玩）
+## 🎮 仓库内置源码一览（30 款，双击即玩）
 
-### 2026 精选（1 款）
+### 2026 精选单文件 3D 游戏（5 款，位于 `featured/`）
 | 项目 | 简介 | 入口文件 |
 | --- | --- | --- |
 | 🚀 急速苍穹 Sky Rush | 单文件 3D 美漫空战竞速（6 架战机 + 高空螺旋赛道） | `featured/sky-rush/index.html` |
+| ⛷️ 雪线狂飙滑雪 Frostline Wildrun | 3D 雪山极速滑降单文件游戏 | `featured/frostline-wildrun/index.html` |
+| 🚂 黄金时刻蒸汽列车 The Golden Line | 日落光影 3D 蒸汽列车驾驶单文件游戏 | `featured/golden-line/index.html` |
+| 🛩️ 峡湾水上飞机 Fjord Flight | 3D 北欧峡湾水上飞机起降飞行模拟 | `featured/fjord-flight/index.html` |
+| ⛵ 风暴航路 Storm Passage | 3D 狂风巨浪航海生存单文件游戏 | `featured/storm-passage/index.html` |
 
 ### 经典摸鱼游戏（15 款，位于 `classic/games/`）
 | 项目 | 简介 | 入口文件 |
