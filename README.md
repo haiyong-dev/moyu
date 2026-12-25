@@ -44,8 +44,12 @@ moyu/
 ## 🔥 海拥更多开源项目推荐
 
 - **🧰 [海拥工具箱（微信小程序 · 57 款实用工具合集）](https://github.com/haiyong-dev/haiyong-toolbox)**：原生微信小程序 4 大分包架构，内置趣味摸鱼（11 款）、生活计算（21 款）、开发效率（14 款）与图片处理（11 款）共 57 款高频实用工具，MIT 开源！
-- **🎄 [海拥 3D 放映室 · 圣诞特辑](https://3d.haiyong.site/christmas/)**：精选高颜值可交互 WebGL 圣诞作品合集。
 - **🏠 海拥主页**：[https://haiyong.site/](https://haiyong.site/)
+- **🛠️ 海拥在线工具箱**：[https://tools.haiyong.site/](https://tools.haiyong.site/)
+- **🎬 海拥 3D 放映室**：[https://3d.haiyong.site/](https://3d.haiyong.site/)（[圣诞特辑](https://3d.haiyong.site/christmas/)）
+- **💻 海拥代码库**：[https://code.haiyong.site/](https://code.haiyong.site/)
+- **🧭 星海导航**：[https://xhnav.com/](https://xhnav.com/)
+- **📝 海拥博客**：[https://blog.haiyong.site/](https://blog.haiyong.site/)
 - **💬 联系作者**：[关于海拥](https://blog.haiyong.site/about/) · 微信：`wh18363` · QQ：`1836360247`
 
 ---
